@@ -1,0 +1,12 @@
+{
+  "slug": "new-orleans-audit",
+  "nodeId": "new-orleans-audit",
+  "title": "New Orleans spending audit",
+  "shortLabel": "New Orleans audit",
+  "question": "Where does New Orleans's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-new-orleans-audit",
+  "benchmarkToolsSha": null
+}
